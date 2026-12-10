@@ -9,6 +9,7 @@ My notes and practice code while studying iOS development with Swift, UIKit, and
 - [x] Complex data types
 - [x] Structs, properties, and methods
 - [x] View controllers, storyboards, and the FileManager class
+- [x] UIImageView, UIImage, and UINavigationBar
 - [ ] _More topics coming soon_
 
 ## 📁 Repository Structure
