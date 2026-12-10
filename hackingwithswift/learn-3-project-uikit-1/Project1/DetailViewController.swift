@@ -13,8 +13,11 @@ class DetailViewController: UIViewController {
     
     override func viewDidLoad() {
         super.viewDidLoad()
-
         // Do any additional setup after loading the view.
+        
+        title = selectedImage
+        navigationItem.largeTitleDisplayMode = .never
+        
         if (selectedImage != nil) {
             imageView.image = UIImage(named: selectedImage!)
         }
