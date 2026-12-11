@@ -16,6 +16,7 @@ class ViewController: UITableViewController {
         
         title = "Storm Viewer"
         navigationController?.navigationBar.prefersLargeTitles = true
+        navigationController?.navigationBar.directionalLayoutMargins.leading = 20
         
         let fm = FileManager.default
         let path = Bundle.main.resourcePath!
