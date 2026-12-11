@@ -10,12 +10,14 @@ import UIKit
 class DetailViewController: UIViewController {
     @IBOutlet var imageView: UIImageView!
     var selectedImage: String?
+    var numberOfPicture: Int = 0
+    var totalPicture: Int = 0
     
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view.
         
-        title = selectedImage
+        title = "Picture \(numberOfPicture) of \(totalPicture)"
         navigationItem.largeTitleDisplayMode = .never
         
         if (selectedImage != nil) {

@@ -45,6 +45,8 @@ class ViewController: UITableViewController {
     override func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
         if let vc = storyboard?.instantiateViewController(withIdentifier: "Detail") as? DetailViewController {
             vc.selectedImage = pictures[indexPath.row]
+            vc.numberOfPicture = indexPath.row + 1
+            vc.totalPicture = pictures.count
             navigationController?.pushViewController(vc, animated: true)
         }
     }
