@@ -50,10 +50,16 @@ class ViewController: UIViewController {
         var title: String
         
         if sender.tag == correctAnswer {
-            title = "Correct"
-            score += 1
+            if score == 9 {
+                title = "Final!"
+                score += 1
+            } else {
+                title = "Correct"
+                score += 1
+            }
         } else {
-            title = "Wrong"
+            let correctAnswerText = countries[correctAnswer]
+            title = "Wrong, the correct answer is \(correctAnswerText)"
             score -= 1
         }
         
@@ -61,6 +67,10 @@ class ViewController: UIViewController {
         ac.addAction(UIAlertAction(title: "Continue", style: .default, handler: askQuestion))
         
         present(ac, animated: true)
+        
+        if score == 10 {
+            score = 0
+        }
     }
 }
 
