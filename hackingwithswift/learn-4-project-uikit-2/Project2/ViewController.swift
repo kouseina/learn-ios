@@ -37,6 +37,9 @@ class ViewController: UIViewController {
         countries.shuffle()
         correctAnswer = Int.random(in: 0...2)
         title = countries[correctAnswer].uppercased()
+        let scoreLabel = UILabel()
+        scoreLabel.text = "\(score)"
+        navigationItem.leftBarButtonItem = UIBarButtonItem(customView: scoreLabel)
         
         button1.setImage(UIImage(named: countries[0]), for: .normal)
         button2.setImage(UIImage(named: countries[1]), for: .normal)
