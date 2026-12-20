@@ -11,6 +11,7 @@ My notes and practice code while studying iOS development with Swift, UIKit, and
 - [x] View controllers, storyboards, and the FileManager class
 - [x] UIImageView, UIImage, and UINavigationBar
 - [x] Asset catalogs, buttons, colors
+- [x] UIBarButtonItem and UIActivityViewController
 - [ ] _More topics coming soon_
 
 ## 📁 Repository Structure
