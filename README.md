@@ -12,6 +12,7 @@ My notes and practice code while studying iOS development with Swift, UIKit, and
 - [x] UIImageView, UIImage, and UINavigationBar
 - [x] Asset catalogs, buttons, colors
 - [x] UIBarButtonItem and UIActivityViewController
+- [ ] WKWebView (Apple's extraordinary web widget), UIToolbar (a toolbar component that holds UIBarButtonItems), UIProgressView, delegation, key-value observing
 - [ ] _More topics coming soon_
 
 ## 📁 Repository Structure
@@ -20,7 +21,10 @@ My notes and practice code while studying iOS development with Swift, UIKit, and
 hackingwithswift/
 ├── learn-1-complex-data-types/      # Complex data types
 ├── learn-2-structs/                 # Structs, properties, and methods
-└── learn-3-project-uikit-1/         # Project 1: Storm Viewer (UIKit)
+├── learn-3-project-uikit-1/         # Project 1: Storm Viewer (UIKit)
+├── learn-4-project-uikit-2/         # Project 2: Guess the Flag
+├── learn-5-project-uikit-3/         # Project 1 continued: Storm Viewer with sharing
+└── learn-6-project-uikit-4/         # Project 4: Easy Browser (in progress)
 ```
 
 ## ▶️ Running the Code
